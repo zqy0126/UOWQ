@@ -1,0 +1,15 @@
+{
+    "data_augmentation": true,
+    "resnet18": true,
+    "resnet50_augmix": false,
+    "dinov2": false,
+    "vit": false,
+    "vit_attn_tune": false,
+    "freeze_bn": false,
+    "lars": false,
+    "linear_steps": 500,
+    "resnet_dropout": 0.0,
+    "vit_dropout": 0.0,
+    "nonlinear_classifier": false,
+    "batch_size": 256
+}
