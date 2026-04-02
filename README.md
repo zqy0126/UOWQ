@@ -1,14 +1,46 @@
-# OSW
+# UOWQ
 
-准备预训练模型 opti_pre_models_vits_850batch 和 opti_pre_models_vits_900batch_officehome
+## Introduction
 
-执行以下命令计算最优 alpha 和 l 组合
+This repository contains the official implementation for UOWQ (Unified Optimization of Weights and Quantities), a multi-source transfer learning framework that jointly optimizes:
 
-```py
+1. How many source samples to transfer from each source domain, and
+2. How much each source domain should be weighted during target training.
+
+## Quick Start
+
+Prepare datasets under one root directory, for example:
+
+```text
+<DATA_ROOT>/domain_net
+<DATA_ROOT>/office_home
+```
+
+Use the two official training scripts:
+
+```bash
+# DomainNet setting
 bash domainbed/scripts/hyperparameters_12_13_scratch_dynamic_formu_vit_fea_cc.sh
+
+# Office-Home setting
 bash domainbed/scripts/hyperparameters_12_13_scratch_dynamic_formu_vit_fea_officehome_cc.sh
 ```
 
-原始实验结果位于 out.txt
+These scripts already contain the full training/evaluation pipeline used in this project.
 
-绘图脚本位于 osw_visual_source.py
+## Reproduce
+
+Pretrained checkpoints for all domains are publicly available at [Checkpoint](https://drive.google.com/file/d/1k6rW9Oyg_l93sFsLByCFfCjI2l8Fnwlc/view?usp=drive_link).
+
+## Acknowledgement
+
+This project is built on top of [DomainBed](https://github.com/facebookresearch/DomainBed) and reuses parts of its infrastructure.
+We sincerely thank the DomainBed authors and contributors for their open-source efforts.
+
+## Citation
+
+If you find this repository useful, please cite the corresponding paper:
+
+```bibtex
+TODO
+```
